@@ -8,8 +8,7 @@ export default function Hero() {
         <p className="hero-intro">WEB3&nbsp; / &nbsp;TECH&nbsp; / &nbsp;CREATIVITY</p>
         <h1>Curious by nature.<br /><span>Building what's next.</span></h1>
         <p className="hero-description">
-          I'm @layycon — exploring the Web3 ecosystem, building digital experiences
-          and connecting with people shaping what comes next.
+          My name is Henry (@layycon), and I'm passionate about exploring Web3, bringing ideas to life through digital experiences, and connecting with people shaping what comes next across the ecosystem.
         </p>
         <div className="hero-actions">
           <a className="hero-primary" href="#about">Get to know me <ArrowDownRight size={16} /></a>
